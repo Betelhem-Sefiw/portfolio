@@ -25,7 +25,9 @@
         
         <h1>Betelhem Sefiw</h1>
         <img src="images/project-profile.jpg" alt="Portrait of Betelhem Sefiw smiling" title="Betelhem Sefiw" width="200" height="330">
-        <p>Software Engineering student and aspiring web developer.</p>
+        
+        <p class="tagline">Software Engineering student and aspiring web developer.</p>
+        
         <nav>
             <a href="#about">About</a> | 
             <a href="#skills">Skills</a> | 
@@ -156,13 +158,13 @@ My current focus is on <mark>front-end development</mark>,<br> with the goal to 
 
         <section id="projects">
             <h2>Projects</h2>
-            <article>
+            <article class="card">
                 <h3>Personal Finance Management</h3>
                 <p>A console-based C++ application designed to manage personal income and expenses, track transactions, calculate account balances, and organize financial records.</p>
                 <img src="images/project-personalFinanceManagment.png" alt="Screenshot of the personal finance management console application" width="400" height="250">
             </article>
 
-            <article>
+            <article class="card">
                 <h3>Contact Book</h3>
                 <p>A console-based C++ application that allows users to add, search, update, delete, and manage contact information efficiently.</p>
                 <img src="images/project-contactBook.png" alt="Screenshot of the contact book console application" width="400" height="250">
@@ -170,7 +172,7 @@ My current focus is on <mark>front-end development</mark>,<br> with the goal to 
             
             <hr>
 
-            <article>
+            <article class="card">
                 <h3>My First Program</h3>
                 <p>The first thing I wrote in Python was <br><code>user = input("enter your name")</code>. Later I wrote this:</p>
                 <pre><code>age = input("how old are you? ")
@@ -346,8 +348,8 @@ int main() {
                     <textarea name="message" id="message" rows="6" cols="40" required></textarea>
                 </fieldset>
 
-                <button type="submit">Send Message</button>
-                <button type="reset">Clear</button>
+                <button type="submit" class="btn">Send Message</button>
+                <button type="reset" class="btn btn-secondary">Clear</button>
             </form>
         </section>
     </main>
