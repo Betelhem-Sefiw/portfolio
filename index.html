@@ -24,7 +24,7 @@
         <canvas id="logo" width="120" height="120">Betelhem Sefiw logo</canvas>
         
         <h1>Betelhem Sefiw</h1>
-        <img src="images/project-profile.jpg" alt="Portrait of Betelhem Sefiw smiling" title="Betelhem Sefiw" width="200" height="220">
+        <img src="images/project-profile.jpg" alt="Portrait of Betelhem Sefiw smiling" title="Betelhem Sefiw" width="200" height="200">
         
         <p class="tagline">Software Engineering student and aspiring web developer.</p>
         
@@ -103,24 +103,19 @@ My current focus is on <mark>front-end development</mark>,<br> with the goal to 
                 </li>
             </ul>
             
-            <div class="skills">
-                <label for="html">HTML:</label> 
-                <output id="html-out" for="html">40%</output>
-                <input type="range" id="html" min="0" max="100" value="40">
-                <br><br>
-
-                <label for="python">Python:</label> 
-                <output id="python-out" for="python">70%</output>
-                <input type="range" id="python" min="0" max="100" value="70">
-                <br><br>
-
-                <label for="js">JavaScript:</label> 
-                <output id="js-out" for="js">20%</output>
-                <input type="range" id="js" min="0" max="100" value="20">
-                <br><br>
-                
-                <canvas id="chart" width="300" height="150">Your browser does not support the canvas element.</canvas>
-            </div>
+            <h3>Skill Levels</h3>
+            <p>
+                <label for="lvl-html">HTML</label>
+                <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
+            </p>
+            <p>
+                <label for="lvl-python">Python</label>
+                <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
+            </p>
+            <p>
+                <label for="lvl-js">JavaScript</label>
+                <meter id="lvl-js" value="0.2" min="0" max="1" low="0.3" high="0.7" optimum="1">20%</meter>
+            </p>
         </section>
 
         <hr>
@@ -374,23 +369,6 @@ int main() {
         ctx.textAlign = "center";
         ctx.textBaseline = "middle";
         ctx.fillText("BS", 60, 60);
-
-        // Chart
-        const chart = document.getElementById('chart');
-        const chartCtx = chart.getContext('2d');
-        chartCtx.fillStyle = "#1f5fa8"; 
-        chartCtx.fillRect(20, 60, 40, 60); 
-        chartCtx.fillStyle = "black";
-        chartCtx.font = "14px Arial";
-        chartCtx.fillText("HTML", 20, 140); 
-        chartCtx.fillStyle = "#1f5fa8"; 
-        chartCtx.fillRect(100, 30, 40, 90); 
-        chartCtx.fillStyle = "black";
-        chartCtx.fillText("Python", 100, 140); 
-        chartCtx.fillStyle = "#1f5fa8"; 
-        chartCtx.fillRect(180, 100, 40, 20); 
-        chartCtx.fillStyle = "black";
-        chartCtx.fillText("JS", 180, 140); 
     </script>
 </body>
 </html>

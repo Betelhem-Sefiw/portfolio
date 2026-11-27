@@ -2,26 +2,33 @@
 /* ---------- Base ---------- */
 
 /* Palette
-   Primary: #1f5fa8
-   Dark:    #22313f
-   Accent:  hsl(37, 91%, 55%)
-   Light:   #f4f6f9
-   white: #ffffff
+   Primary: #2c5f5d (slate green)
+   Dark:    #1a2b2b (deep teal)
+   Accent:  #e6a817 (warm gold)
+   Light:   #f8f5f0 (warm cream)
+   white:   #ffffff
 */
+
+* {
+    box-sizing: border-box;
+}
+
 body {
-    background-color: #f4f6f9;
-    color: #22313f;
+    margin: 0;
+    background-color: #f8f5f0;
+    color: #1a2b2b;
     font-family: 'Poppins', Arial, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
 }
+
 h1, h2, h3 {
     line-height: 1.2;
     font-weight: 600;
 }
 
 h1 {
-    color: #1f5fa8;
+    color: #2c5f5d;
     font-size: 2.5rem;
     text-align: center;
     font-weight: 700; 
@@ -29,19 +36,19 @@ h1 {
 }
 
 h2 {
-    color: rgb(31, 95, 168);
+    color: rgb(44, 95, 93);
     font-size: 1.8rem;
     text-transform: uppercase;
     letter-spacing: 2px;
 }
 
 h3 {
-    color: hsl(212, 69%, 39%);
+    color: hsl(178, 37%, 27%);
     font-size: 1.2rem;
 }
 
 mark {
-    background-color: rgba(245, 166, 35, 0.35);
+    background-color: rgba(230, 168, 23, 0.35);
 }
 
 html {
@@ -49,7 +56,7 @@ html {
 }
 
 a {
-    color: #1f5fa8;
+    color: #2c5f5d;
     text-decoration: none;
 }
 
@@ -62,7 +69,6 @@ code, pre {
     font-family: 'Courier New', monospace;
 }
 
-
 .tagline {
     text-align: center;
     font-size: 1.2rem;
@@ -71,7 +77,7 @@ code, pre {
 }
 
 .btn {
-    background-color: #1f5fa8;
+    background-color: #2c5f5d;
     color: white;
     font-family: inherit;
     font-size: 1rem;
@@ -87,14 +93,96 @@ code, pre {
     background-color: white;
 }
 
-#contact {
-    background-color: #e8eef6;
+/* ---------- Layout ---------- */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1rem;
 }
 
+header {
+    background-image: url("../images/pattern.png"),
+                      linear-gradient(135deg, #2c5f5d, #1a2b2b);
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+footer {
+    background-color: #1a2b2b;
+    color: rgba(255, 255, 255, 0.8);
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: 3rem;
+}
+
+/* ---------- Header Specificity ---------- */
+header h1 {
+    color: white;
+}
+
+header .tagline {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+header nav a:link,
+header nav a:visited {
+    color: white;
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+header nav a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+header .btn {
+    background-color: #e6a817;
+    color: #1a2b2b;
+}
+
+#logo,
+header img {
+    display: block;
+    margin: 0 auto 1rem;
+}
+
+header img {
+    border: 4px solid white;
+    border-radius: 50%;
+}
+
+/* ---------- Navigation ---------- */
 nav a {
     font-weight: 600;
     text-transform: uppercase;
     font-size: 0.9rem;
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    margin: 0.25rem;
+    border: 2px solid #2c5f5d;
+}
+
+label[for^="lvl"] {
+    display: inline-block;
+    width: 7rem;
+}
+
+/* ---------- Sections and Cards ---------- */
+section,
+aside {
+    margin: 2rem 0;
+    padding: 1.5rem;
+}
+
+aside {
+    border-left: 6px solid #e6a817;
+    background-image: radial-gradient(circle at top left, #fff3dc, white 70%);
+}
+
+.card {
+    padding: 1rem 1.5rem;
+    margin: 1rem 0;
+    border: 1px solid #d5dde8;
 }
 
 .card > p {
@@ -105,140 +193,24 @@ h2 + p {
     font-size: 1.1rem;
 }
 
-
-legend ~ label {
-    font-weight: 600;
-}
-/* ---------- Forms ---------- */
-input[type="text"],
-input[type="email"],
-input[type="number"],
-input[type="date"],
-select,
-textarea {
-    border: 2px solid #1f5fa8;
-    font-family: inherit;
-    font-size: 1rem;
-}
-
-abbr[title] {
-    cursor: help;
-    text-decoration: underline dotted;
-}
-
-[class*="btn"] {
-    text-transform: uppercase;
-    letter-spacing: 1px;
-}
-
-/* ---------- Link icons ---------- */
-a[href^="https"]::after {
-    content: " ↗"; /* leaves this site */
-}
-a[href^="mailto"]::before {
-    content: "✉ ";
-}
-a[href^="tel"]::before {
-    content: "☎ ";
-}
-a[download]::before {
-    content: "⬇ ";
-}
-
-h2::before {
-    content: "// ";
-    color: hsl(37, 91%, 55%); /* accent orange */
-}
-h2 + p::first-line {
-    font-weight: 600;
-}
-
-/* ---------- Link states ---------- */
-a:link { color: #1f5fa8; } /* not visited yet */
-a:visited { color: #6a3fa0; } /* already visited */
-a:hover { color: hsl(37, 91%, 45%); text-decoration: underline; }
-a:active { color: #b03a2e; } /* while the mouse button is down */
-
-.btn:hover {
-    background-color: #174a84; /* darker blue */
-}
-.btn-secondary:hover {
-    background-color: #445566;
-}
-
-/* first step of every ordered list */
-ol li:first-child {
-    font-weight: 600;
-}
-/* striped table rows */
-tbody tr:nth-child(even) {
-    background-color: #eef2f7;
-}
-/* ---------- Layout ---------- */
-main {
-    max-width: 900px;
-    margin: 0 auto;
-    padding: 0 1rem;
-}
-
-header {
-    text-align: center;
-    padding: 2rem 1rem;
-}
-
-footer {
-    text-align: center;
-    padding: 1.5rem 1rem;
-    margin-top: 3rem;
-}
-#logo,
-header img {
-    display: block;
-    margin: 0 auto 1rem;
-}
-
-header img {
-    border: 4px solid white;
-    border-radius: 50%; /* rounds the corners into a circle */
-}
-
-nav a {
-    display: inline-block;
-    padding: 0.5rem 1rem;
-    margin: 0.25rem;
-    border: 2px solid #1f5fa8;
-}
-
-label[for^="lvl"] {
-    display: inline-block;
-    width: 7rem;
-}
-section,
-aside {
-    margin: 2rem 0;
-    padding: 1.5rem;
-}
-
-aside {
-    border-left: 6px solid hsl(37, 91%, 55%);
-}
-
-.card {
-    padding: 1rem 1.5rem;
-    margin: 1rem 0;
-    border: 1px solid #d5dde8;
-}
-
 .card img,
 video {
     display: block;
-    max-width: 100%; /* never wider than the card */
-    height: auto; /* keep the proportions */
+    max-width: 100%;
+    height: auto;
+}
+
+.card img {
+    opacity: 0.85;
+}
+
+.card:hover img {
+    opacity: 1;
 }
 
 iframe {
     display: block;
-    max-width: 100%; /* no height: auto here, iframes have no natural height */
+    max-width: 100%;
 }
 
 .btn {
@@ -252,25 +224,100 @@ fieldset {
     border: 2px solid #d5dde8;
 }
 
+/* ---------- Forms ---------- */
 input[type="text"],
 input[type="email"],
 input[type="number"],
 input[type="date"],
 select,
 textarea {
+    border: 2px solid #2c5f5d;
+    font-family: inherit;
+    font-size: 1rem;
     padding: 0.4rem;
 }
-/* ---------- Tables ---------- */
+
+abbr[title] {
+    cursor: help;
+    text-decoration: underline dotted;
+}
+
+[class*="btn"] {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+legend ~ label {
+    font-weight: 600;
+}
+
+/* ---------- Contact Section ---------- */
+#contact {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)),
+                      url("../images/contact-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* ---------- Dialogs ---------- */
+dialog::backdrop {
+    background-color: rgba(11, 45, 85, 0.6);
+}
+
+/* ---------- Link Icons ---------- */
+a[href^="https"]::after {
+    content: " ↗";
+}
+a[href^="mailto"]::before {
+    content: "✉ ";
+}
+a[href^="tel"]::before {
+    content: "☎ ";
+}
+a[download]::before {
+    content: "⬇ ";
+}
+
+h2::before {
+    content: "// ";
+    color: #e6a817;
+}
+h2 + p::first-line {
+    font-weight: 600;
+}
+
+/* ---------- Link States ---------- */
+a:link { color: #2c5f5d; }
+a:visited { color: #6a3fa0; }
+a:hover { color: #e6a817; text-decoration: underline; }
+a:active { color: #b03a2e; }
+
+.btn:hover {
+    background-color: #1f4543;
+}
+.btn-secondary:hover {
+    background-color: #445566;
+}
+
+/* ---------- Lists & Tables ---------- */
+ol li:first-child {
+    font-weight: 600;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #eef2f7;
+}
+
 table {
-    border-collapse: collapse; /* one line between cells, like cellspacing="0" */
+    border-collapse: collapse;
     margin: 1rem 0;
     background-color: white;
 }
 
-th,
-td {
-    border: 1px solid #c5d0de; /* like border="1" */
-    padding: 0.5rem 0.75rem; /* like cellpadding */
+th, td {
+    border: 1px solid #c5d0de;
+    padding: 0.5rem 0.75rem;
 }
 
 caption {
@@ -278,7 +325,6 @@ caption {
     padding: 0.5rem;
 }
 
-/* ---------- Lists ---------- */
 ul ul {
-    list-style-type: square; /* like type="square" */
+    list-style-type: square;
 }
