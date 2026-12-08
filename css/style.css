@@ -116,7 +116,7 @@ footer {
     margin-top: 3rem;
 }
 
-/* ---------- Header Specificity ---------- */
+
 header h1 {
     color: white;
 }
@@ -151,7 +151,7 @@ header img {
     border-radius: 50%;
 }
 
-/* ---------- Navigation ---------- */
+
 nav a {
     font-weight: 600;
     text-transform: uppercase;
@@ -167,7 +167,7 @@ label[for^="lvl"] {
     width: 7rem;
 }
 
-/* ---------- Sections and Cards ---------- */
+
 section,
 aside {
     margin: 2rem 0;
@@ -251,7 +251,6 @@ legend ~ label {
     font-weight: 600;
 }
 
-/* ---------- Contact Section ---------- */
 #contact {
     background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)),
                       url("../images/contact-bg.jpg");
@@ -260,12 +259,12 @@ legend ~ label {
     background-attachment: fixed;
 }
 
-/* ---------- Dialogs ---------- */
+
 dialog::backdrop {
     background-color: rgba(11, 45, 85, 0.6);
 }
 
-/* ---------- Link Icons ---------- */
+
 a[href^="https"]::after {
     content: " ↗";
 }
@@ -287,7 +286,7 @@ h2 + p::first-line {
     font-weight: 600;
 }
 
-/* ---------- Link States ---------- */
+
 a:link { color: #2c5f5d; }
 a:visited { color: #6a3fa0; }
 a:hover { color: #e6a817; text-decoration: underline; }
@@ -300,7 +299,7 @@ a:active { color: #b03a2e; }
     background-color: #445566;
 }
 
-/* ---------- Lists & Tables ---------- */
+
 ol li:first-child {
     font-weight: 600;
 }
@@ -327,4 +326,34 @@ caption {
 
 ul ul {
     list-style-type: square;
+}
+
+/* -----------------------------------------
+   Chapter 3: Part III 
+   Lab 21: Float and overflow 
+   ----------------------------------------- */
+
+/* 2. Float the screenshots */
+.screenshot {
+    float: left;
+    margin: 0.5rem 1rem 0.5rem 0; /* space on the right and below, where the text is */
+}
+
+/* 4. Clear the float so the card grows to contain its floated image. */
+.card::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.card {
+    overflow: auto; /* the card grows to wrap around its floated image */
+}
+
+/* 7. Give the code snippet a dark box */
+pre {
+    background-color: #223333;
+    color: #eee;
+    padding: 1rem;
+    overflow-x: auto;
 }
