@@ -585,3 +585,72 @@ textarea {
     }
 }
 
+/* -----------------------------------------
+   Lab 27: Transitions and animations
+   ----------------------------------------- */
+
+/* Part A - Transitions */
+
+/* 1. Smooth the colours you already have */
+a,
+.btn,
+.card img {
+    transition: background-color 0.3s ease;
+}
+
+/* 2. Make cards lift on hover */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px var(--shadow);
+}
+
+/* Part B - Animation with keyframes */
+
+/* 4. Fade the header in from below */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-text {
+    animation: fadeIn 0.8s ease-out 0.2s both;
+}
+
+/* 5. Spin the logo once */
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+#logo {
+    animation: spin 1s ease-out;
+}
+
+/* 6. Make the badge pulse forever, using percentage steps */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+    100% { transform: scale(1); }
+}
+
+.badge {
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* Part C - Respect visitors who turn motion off */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
