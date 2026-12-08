@@ -113,14 +113,14 @@ main {
 header {
     background-image: url("../images/pattern.png"),
                       linear-gradient(135deg, var(--primary), var(--ink));
-    color: var(--paper);
+    color: var(--ink); /* Changed from var(--paper) so it stays visible in dark mode */
     text-align: center;
     padding: 2rem 1rem;
 }
 
 footer {
     background-color: var(--ink);
-    color: var(--muted);
+    color: var(--ink); /* Changed from var(--muted) so it stays visible in dark mode */
     text-align: center;
     padding: 1.5rem 1rem;
     margin-top: 3rem;
@@ -128,16 +128,16 @@ footer {
 
 
 header h1 {
-    color: var(--paper);
+    color: var(--ink); /* Changed from var(--paper) */
 }
 
 header .tagline {
-    color: var(--muted);
+    color: var(--ink); /* Changed from var(--muted) */
 }
 
 header nav a:link,
 header nav a:visited {
-    color: var(--paper);
+    color: var(--ink); /* Changed from var(--paper) */
     border-color: var(--overlay);
 }
 
@@ -499,12 +499,12 @@ footer > p {
 
 /* Part B - Fix sideways scrolling */
 img {
-    max-width: 100%; /* never wider than its container */
+    max-width: 100%; 
     height: auto;
 }
 
 fieldset {
-    min-width: 0; /* fieldsets refuse to shrink by default */
+    min-width: 0; 
 }
 
 select,
@@ -513,19 +513,17 @@ textarea {
 }
 
 .table-wrap {
-    overflow-x: auto; /* the table scrolls inside its own box */
+    overflow-x: auto; 
 }
 
 /* Part C - Media queries */
 
-/* 600px and below */
 @media (max-width: 600px) {
     .project-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
-/* 500px and below */
 @media (max-width: 500px) {
     header {
         flex-direction: column;
@@ -568,11 +566,9 @@ textarea {
 }
 
 /* Part D - Other conditions and dark mode */
-
-/* Dark mode */
 @media (prefers-color-scheme: dark) {
     :root {
-        --primary: #6fcff4; /* lighter blue reads better on dark */
+        --primary: #6fcff4;
         --primary-dark: #4da3c4;
         --accent: #f7c948;
         --ink: #d7e2ee;
@@ -589,16 +585,12 @@ textarea {
    Lab 27: Transitions and animations
    ----------------------------------------- */
 
-/* Part A - Transitions */
-
-/* 1. Smooth the colours you already have */
 a,
 .btn,
 .card img {
     transition: background-color 0.3s ease;
 }
 
-/* 2. Make cards lift on hover */
 .card {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
@@ -608,9 +600,6 @@ a,
     box-shadow: 0 8px 20px var(--shadow);
 }
 
-/* Part B - Animation with keyframes */
-
-/* 4. Fade the header in from below */
 @keyframes fadeIn {
     from {
         opacity: 0;
@@ -626,7 +615,6 @@ a,
     animation: fadeIn 0.8s ease-out 0.2s both;
 }
 
-/* 5. Spin the logo once */
 @keyframes spin {
     from { transform: rotate(0deg); }
     to { transform: rotate(360deg); }
@@ -636,7 +624,6 @@ a,
     animation: spin 1s ease-out;
 }
 
-/* 6. Make the badge pulse forever, using percentage steps */
 @keyframes pulse {
     0% { transform: scale(1); }
     50% { transform: scale(1.15); }
@@ -647,7 +634,6 @@ a,
     animation: pulse 1.5s ease-in-out infinite;
 }
 
-/* Part C - Respect visitors who turn motion off */
 @media (prefers-reduced-motion: reduce) {
     * {
         animation: none !important;
