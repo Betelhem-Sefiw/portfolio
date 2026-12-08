@@ -492,3 +492,96 @@ footer > p {
     column-gap: 2rem;
     row-gap: 1rem;
 }
+
+/* -----------------------------------------
+   Lab 26: Responsive design
+   ----------------------------------------- */
+
+/* Part B - Fix sideways scrolling */
+img {
+    max-width: 100%; /* never wider than its container */
+    height: auto;
+}
+
+fieldset {
+    min-width: 0; /* fieldsets refuse to shrink by default */
+}
+
+select,
+textarea {
+    max-width: 100%;
+}
+
+.table-wrap {
+    overflow-x: auto; /* the table scrolls inside its own box */
+}
+
+/* Part C - Media queries */
+
+/* 600px and below */
+@media (max-width: 600px) {
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 500px and below */
+@media (max-width: 500px) {
+    header {
+        flex-direction: column;
+    }
+    
+    .hero-text,
+    .hero-text h1,
+    .hero-text .tagline {
+        text-align: center;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    .project-grid,
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .screenshot {
+        float: none;
+        width: 100%;
+        margin: 0 0 1rem;
+    }
+    
+    section,
+    aside {
+        padding: 1rem;
+    }
+    
+    nav a {
+        padding: 0.8rem 0.6rem;
+        font-size: 0.8rem;
+    }
+    
+    footer {
+        flex-direction: column;
+    }
+}
+
+/* Part D - Other conditions and dark mode */
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --primary: #6fcff4; /* lighter blue reads better on dark */
+        --primary-dark: #4da3c4;
+        --accent: #f7c948;
+        --ink: #d7e2ee;
+        --muted: #9fb0c4;
+        --paper: #16222b;
+        --border: #2d3c4a;
+        --shadow: rgba(0, 0, 0, 0.5);
+        --overlay: rgba(22, 34, 43, 0.88);
+        --glow: #213b4a;
+    }
+}
+

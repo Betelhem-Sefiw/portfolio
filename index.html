@@ -18,11 +18,12 @@
 </head>
 
 <body>
-    <!-- From Lab 22 -->
+    <!-- Lab 22: Step 6 - Back to top link -->
     <a href="#top" class="back-to-top">Top</a>
 
+    <!-- Lab 22: Step 5 - Give the header an id -->
     <header id="top" class="hero">
-        <!-- From Lab 23 -->
+        <!-- Lab 23: Step 1 - Wrap text inside hero-text -->
         <div class="hero-text">
             <h1>Betelhem Sefiw</h1>
             <p class="tagline">Software Engineering student and aspiring web developer.</p>
@@ -82,7 +83,7 @@ My current focus is on <mark>front-end development</mark>,<br> with the goal to 
 
         <section id="skills">
             <h2>Skills</h2>
-            <!-- 4. Wrap the content under <h2> inside skills-grid -->
+            <!-- Lab 24: Step 4 - Wrap the content under the h2 inside skills-grid -->
             <div class="skills-grid">
                 <div>
                     <h3>Programming Languages</h3>
@@ -160,9 +161,10 @@ My current focus is on <mark>front-end development</mark>,<br> with the goal to 
 
         <section id="projects">
             <h2>Projects</h2>
-            <!-- 1. Wrap the three project cards in project-grid -->
+            <!-- Lab 24: Step 1 - Wrap the three cards in project-grid -->
             <div class="project-grid">
                 <article class="card">
+                    <!-- Lab 22: Step 7 - New badge -->
                     <h3>Library Management System <span class="badge">New</span></h3>
                     <p>A console-based C++ application designed to manage personal income and expenses, track transactions, calculate account balances, and organize financial records.</p>
                     <img src="images/project-personalFinanceManagment.png" alt="Screenshot of the personal finance management console application" width="400" height="250">
@@ -204,62 +206,66 @@ int main() {
             <span id="degree-label">40%</span>
             
             <p>The following table shows my academic record so far:</p>
-            <table>
-                <caption>Academic Record — BSc in Software Engineering</caption>
-                <thead>
-                    <tr>
-                        <th>Year</th>
-                        <th>Semester</th>
-                        <th>Course</th>
-                        <th>Credit Hours</th>
-                        <th>Grade</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <th rowspan="4">Year 1</th>
-                        <td rowspan="2">Semester I</td>
-                        <td>Fundamentals of Programming I</td>
-                        <td>3</td>
-                        <td>B+</td>
-                    </tr>
-                    <tr>
-                        <td>Discrete Mathematics</td>
-                        <td>4</td>
-                        <td>A+</td>
-                    </tr>
-                    <tr>
-                        <td rowspan="2">Semester II</td>
-                        <td>Fundamentals of Programming II</td>
-                        <td>3</td>
-                        <td>A-</td>
-                    </tr>
-                    <tr>
-                        <td>Discrete Mathematics</td>
-                        <td>4</td>
-                        <td>A+</td>
-                    </tr>
-                    <tr>
-                        <th rowspan="2">Year 2</th>
-                        <td rowspan="2">Semester I</td>
-                        <td>Data Structures & Algorithms</td>
-                        <td>4</td>
-                        <td>A</td>
-                    </tr>
-                    <tr>
-                        <td>Internet Programming I</td>
-                        <td>3</td>
-                        <td>A</td>
-                    </tr>
-                </tbody>
-                <tfoot>
-                    <tr>
-                        <th colspan="3">Total credit hours</th>
-                        <th>21</th>
-                        <th></th>
-                    </tr>
-                </tfoot>
-            </table>
+            
+            <!-- Lab 26: Step 4 - Wrap the table in table-wrap -->
+            <div class="table-wrap">
+                <table>
+                    <caption>Academic Record — BSc in Software Engineering</caption>
+                    <thead>
+                        <tr>
+                            <th>Year</th>
+                            <th>Semester</th>
+                            <th>Course</th>
+                            <th>Credit Hours</th>
+                            <th>Grade</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th rowspan="4">Year 1</th>
+                            <td rowspan="2">Semester I</td>
+                            <td>Fundamentals of Programming I</td>
+                            <td>3</td>
+                            <td>B+</td>
+                        </tr>
+                        <tr>
+                            <td>Discrete Mathematics</td>
+                            <td>4</td>
+                            <td>A+</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2">Semester II</td>
+                            <td>Fundamentals of Programming II</td>
+                            <td>3</td>
+                            <td>A-</td>
+                        </tr>
+                        <tr>
+                            <td>Discrete Mathematics</td>
+                            <td>4</td>
+                            <td>A+</td>
+                        </tr>
+                        <tr>
+                            <th rowspan="2">Year 2</th>
+                            <td rowspan="2">Semester I</td>
+                            <td>Data Structures & Algorithms</td>
+                            <td>4</td>
+                            <td>A</td>
+                        </tr>
+                        <tr>
+                            <td>Internet Programming I</td>
+                            <td>3</td>
+                            <td>A</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th colspan="3">Total credit hours</th>
+                            <th>21</th>
+                            <th></th>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
         </section>
         
         <hr>
@@ -268,7 +274,7 @@ int main() {
         <section id="contact">
             
             <h2>Contact</h2>
-            <!-- From Lab 23 -->
+            <!-- Lab 23: Step 7 - Wrap paragraphs in contact-links -->
             <div class="contact-links">
                 <p>Address:<br>Addis Ababa,<br>Ethiopia</p>
                 <p>Email: <a href="mailto:betelhemsefiw28@gmail.com">betelhemsefiw28@gmail.com</a></p>
@@ -363,12 +369,10 @@ int main() {
     
     <footer>
         <p>Copyright &copy; 2026 Betelhem Sefiw. All rights reserved.</p>
-
         <p>Last updated: <time datetime="2026-11-05">5 November 2026</time></p>
     </footer>
 
     <script>
-        // Logo
         const canvas = document.getElementById('logo');
         const ctx = canvas.getContext('2d');
         ctx.fillStyle = "#2c5f5d";
