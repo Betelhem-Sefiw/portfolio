@@ -15,31 +15,29 @@
     <link rel="stylesheet" href="css/style.css">
     
     <link rel="icon" type="image/png" href="images/project-favcon.png">
-    
-    
 </head>
 
 <body>
-    <!-- 6. Back-to-top link -->
+    <!-- From Lab 22 -->
     <a href="#top" class="back-to-top">Top</a>
 
-    <!-- 5. Give the header an id -->
-    <header id="top">
-        <canvas id="logo" width="120" height="120">Betelhem Sefiw logo</canvas>
-        
-        <h1>Betelhem Sefiw</h1>
-        <img src="images/project-profile.jpg" alt="Portrait of Betelhem Sefiw smiling" title="Betelhem Sefiw" width="200" height="200">
-        
-        <p class="tagline">Software Engineering student and aspiring web developer.</p>
-        
-        <nav>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#education">Education</a>
-            <a href="#contact">Contact</a>
-            <a href="projects.html">All Projects</a>
-        </nav>
+    <header id="top" class="hero">
+        <!-- 1. Wrap text inside hero-text -->
+        <div class="hero-text">
+            <h1>Betelhem Sefiw</h1>
+            <p class="tagline">Software Engineering student and aspiring web developer.</p>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+                <a href="projects.html">All Projects</a>
+            </nav>
+        </div>
+
+        <canvas id="logo" width="120" height="120" data-text="Betelhem Sefiw logo">Betelhem Sefiw logo</canvas>
+        <img src="images/project-profile.jpg" alt="Portrait of Betelhem Sefiw smiling" title="Betelhem Sefiw" width="200" height="200" class="profile-img">
     </header>
     <hr>
     
@@ -108,6 +106,7 @@ My current focus is on <mark>front-end development</mark>,<br> with the goal to 
             </ul>
             
             <h3>Skill Levels</h3>
+            <!-- Note: Your turn says to add classes here, but it's optional. I left it exactly as is for now. -->
             <p>
                 <label for="lvl-html">HTML</label>
                 <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
@@ -158,7 +157,6 @@ My current focus is on <mark>front-end development</mark>,<br> with the goal to 
         <section id="projects">
             <h2>Projects</h2>
             <article class="card">
-                <!-- 7. New badge -->
                 <h3>Library Management System <span class="badge">New</span></h3>
                 <p>A console-based C++ application designed to manage personal income and expenses, track transactions, calculate account balances, and organize financial records.</p>
                 <img src="images/project-personalFinanceManagment.png" alt="Screenshot of the personal finance management console application" width="400" height="250">
@@ -265,12 +263,15 @@ int main() {
         <section id="contact">
             
             <h2>Contact</h2>
-            <p>Address:<br>Addis Ababa,<br>Ethiopia</p>
-            <p>Email: <a href="mailto:betelhemsefiw28@gmail.com">betelhemsefiw28@gmail.com</a></p>
-            <p>Phone: <a href="tel:+251930908051">+251&nbsp;930&nbsp;908&nbsp;051</a></p>
-            <p>GitHub: <a href="https://github.com/Betelhem-Sefiw" target="_blank" rel="noopener">github.com/Betelhem-Sefiw</a></p>
-            <p>LinkedIn: <a href="https://www.linkedin.com/in/betelhem-sefiw-b166363a7" target="_blank" rel="noopener">linkedin.com/betelhem-sefiw-b166363a7</a></p>
-            <p><a href="files/cv.pdf" download>Download my <abbr title="Curriculum Vitae">CV</abbr> (<abbr title="Portable Document Format">PDF</abbr>)</a></p>
+            <!-- 7. Wrap paragraphs in contact-links -->
+            <div class="contact-links">
+                <p>Address:<br>Addis Ababa,<br>Ethiopia</p>
+                <p>Email: <a href="mailto:betelhemsefiw28@gmail.com">betelhemsefiw28@gmail.com</a></p>
+                <p>Phone: <a href="tel:+251930908051">+251&nbsp;930&nbsp;908&nbsp;051</a></p>
+                <p>GitHub: <a href="https://github.com/Betelhem-Sefiw" target="_blank" rel="noopener">github.com/Betelhem-Sefiw</a></p>
+                <p>LinkedIn: <a href="https://www.linkedin.com/in/betelhem-sefiw-b166363a7" target="_blank" rel="noopener">linkedin.com/betelhem-sefiw-b166363a7</a></p>
+                <p><a href="files/cv.pdf" download>Download my <abbr title="Curriculum Vitae">CV</abbr> (<abbr title="Portable Document Format">PDF</abbr>)</a></p>
+            </div>
 
             <h3>Connect with me</h3>
             <img src="images/connect-banner.png" usemap="#connectmap" alt="Connect banner: GitHub, LinkedIn, Email" width="600" height="200">

@@ -418,3 +418,68 @@ a.back-to-top {
     border: 1px solid #d5dde8;
     text-align: center;
 }
+
+/* [ ... Keep all your existing CSS above this line ... ] */
+
+/* -----------------------------------------
+   Lab 23: Flexbox
+   ----------------------------------------- */
+
+/* 3. Make the header a container */
+header.hero {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* 4. Flex the text block */
+.hero-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+/* 4. Set margin auto for the image/logo */
+.hero-text h1, 
+.hero-text .tagline {
+    margin: 0;
+}
+
+.hero-text nav {
+    margin-top: 1rem;
+}
+
+/* 5. Experiment with hero-header */
+/* You can change flex-direction to column, row-reverse, etc. */
+
+/* 6. Add a nav and footer */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+footer > p {
+    margin: 0.25rem 0;
+}
+
+/* 7. Contact links */
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.contact-links p {
+    margin: 0;
+    padding: 0.4rem 0.8rem;
+    background-color: white;
+    border: 1px solid #d5dde8;
+}
