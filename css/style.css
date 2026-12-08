@@ -357,3 +357,64 @@ pre {
     padding: 1rem;
     overflow-x: auto;
 }
+/* [ ... Keep all your existing CSS above this line ... ] */
+
+/* -----------------------------------------
+   Lab 22: Position, z-index, centring
+   ----------------------------------------- */
+
+/* 1. Sticky menu */
+body > nav {
+    position: sticky;
+    top: 0;
+    background-color: #f8f5f0;
+    text-align: center;
+    padding: 0.5rem;
+    z-index: 100; /* Added in Part D */
+}
+
+/* 6. Fix the back-to-top button */
+a.back-to-top {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    background-color: hsl(37, 91%, 55%);
+    color: #1a2b2b;
+    padding: 0.8rem 1rem;
+    font-weight: 600;
+    z-index: 100; /* Added in Part D */
+}
+
+/* 8. Card relative, badge absolute */
+.card {
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    background-color: hsl(37, 91%, 55%);
+    color: #1a2b2b;
+    font-size: 0.75rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 1rem;
+}
+
+/* 12. Centering the thank-you box */
+.thanks-page {
+    position: relative;
+    min-height: 60vh; /* 60% of the window height */
+}
+
+.thanks-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 420px;
+    padding: 2rem;
+    background-color: white;
+    border: 1px solid #d5dde8;
+    text-align: center;
+}
